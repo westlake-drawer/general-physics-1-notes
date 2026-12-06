@@ -1,5 +1,4 @@
-# General Physics 1 Notes
-
+# General Physics I
 Handwritten lecture notes for **General Physics 1** (Fall 2026) at Westlake
 University, written by **梅雨哲 (Mei Yuzhe)**.
 
