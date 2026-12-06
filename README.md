@@ -11,11 +11,11 @@ engines, and entropy.
 ## Download
 
 The compiled PDF is attached to the
-[latest release](https://github.com/westlake-drawer/general-physics-1-notes/releases/latest).
+[latest release](https://github.com/yuzhe-Mei/general-physics-I/releases/latest).
 It is a scanned copy of handwritten notes; there is no LaTeX source.
 
 The same PDF is indexed on the
-[Westlake Drawer](https://westlake-drawer.github.io/notes/physics/general-physics-1/)
+[Westlake Drawer](https://westlake-drawer.betasdc.duckdns.org/notes/physics/general-physics-1/2026-fall/meiyuzhe/)
 course page.
 
 ## Attribution
